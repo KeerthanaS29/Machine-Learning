@@ -1,0 +1,1 @@
+This repository contains a collection of structured Machine Learning experiments designed to explore, implement, and evaluate various supervised and unsupervised learning algorithms. It focuses on performance benchmarking, model comparison, and experimental reproducibility.
